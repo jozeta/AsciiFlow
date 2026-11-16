@@ -6,7 +6,21 @@ Diagrams can be designed visually with drag-and-drop shapes, orthogonal connecto
 
 **🔗 [Try it live](https://jozeta.github.io/AsciiFlow/)**
 
-![The AsciiFlow editor: shape toolbar on the left, a flowchart on the dotted canvas, and the live ASCII preview panel on the right](docs/screenshots/editor.png)
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/editor.png" alt="The AsciiFlow editor: shape toolbar on the left, a flowchart on the dotted canvas, and the live ASCII preview panel on the right" width="100%"><br><sub>The editor: shape toolbar, canvas and live ASCII preview</sub></td>
+</tr>
+</table>
+
+Version: **1.1.1**
+
+## What's new in 1.1.1
+
+- The version number is shown in the status bar.
+- The canvas starts empty on a first visit; templates are in the Templates menu.
+- Content-Security-Policy, ESLint (dev only) and "Reduce motion" support.
+
+Older versions: see [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

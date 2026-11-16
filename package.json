@@ -1,5 +1,6 @@
 {
   "name": "asciiflow",
+  "version": "1.1.1",
   "private": true,
   "description": "Development tooling for AsciiFlow. The app itself has no dependencies and no build step.",
   "license": "MIT",

@@ -6,12 +6,13 @@ Releases are tagged on GitHub (`vX.Y.Z`). Changes before 1.0.0 are grouped by da
 
 ## Unreleased
 
+## 1.1.1 - 2026-11-12
+
+- The version number (kept in `package.json`) is shown in the status bar; a test keeps the status bar, README and this changelog in step with it. README: version, What's new and a captioned screenshot grid.
 - The canvas starts empty on a first visit (it used to load the flowchart template). Templates are still in the Templates menu; a saved diagram or a share link loads as before.
 - Content-Security-Policy meta tag (scripts only from this site; `data:`/`blob:` images for exports)
 - ESLint (dev-only, with the no-unsanitized rule); CI runs `npm run lint`. Removed unused code
 - Animations and transitions respect the system's "Reduce motion" setting
-
-Nothing yet.
 
 ## 1.1.0 - 2026-11-03
 
